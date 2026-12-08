@@ -5,6 +5,7 @@
 Site: https://bashlab.github.io
 
 ## News
+- December 2026 — CHORD got accepted in AAAI 2027: CHORD compresses multiple sensor modalities into a single payload that can be decoded at several resolutions. The payload is built from coarse to fine, so any prefix of it still gives a valid reconstruction, and its size is known before encoding. (Led by Bibhus) (https://bashlab.github.io/chord_project/)
 - November 2026 — BASH Lab receives a Bosch Research grant: The lab received a research grant from Bosch Research, with Bashima Islam as Lead PI.
 - October 2026 — Nur joins the Digital Health Lab at Samsung Research America as Research Intern: 
 - September 2026 — StoMPP got accepted in NeurIPS 2026: StoMPP binarizes a network one layer at a time, input to output, so every layer being binarized keeps a gradient path to the loss. It trains deep binary networks without a straight-through estimator, and combined with STE it improves ResNet-50 on ImageNet by +17.7 points over vanilla STE, with gains growing with depth. (Led by Evan) (https://arxiv.org/abs/2606.27759)
