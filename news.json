@@ -1,5 +1,13 @@
 [
   {
+  "date": "December 2026",
+  "title": "CHORD got accepted in [red]AAAI 2027[/red]",
+  "content": "CHORD compresses multiple sensor modalities into a single payload that can be decoded at several resolutions. The payload is built from coarse to fine, so any prefix of it still gives a valid reconstruction, and its size is known before encoding. [red](Led by Bibhus)[/red]",
+  "url": "https://bashlab.github.io/chord_project/",
+  "image": "./img/news/chord.png",
+  "category": "publication"
+  },
+  {
     "date": "November 2026",
     "title": "BASH Lab receives a [red]Bosch Research[/red] grant",
     "content": "The lab received a research grant from Bosch Research, with Bashima Islam as Lead PI.",
